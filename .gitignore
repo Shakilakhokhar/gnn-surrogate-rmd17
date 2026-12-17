@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+# datasets and big artefacts stay out of git
+data/raw/*
+data/processed/*
+results/models/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!results/models/.gitkeep
+*.model
+*.pt
+wandb/

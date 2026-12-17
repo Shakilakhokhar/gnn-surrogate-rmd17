@@ -1,0 +1,7 @@
+# Install PyTorch FIRST for your CUDA version (https://pytorch.org), then:
+numpy
+ase
+mace-torch      # NOTE: the package named plain "mace" on PyPI is unrelated
+matplotlib
+pandas
+pytest
